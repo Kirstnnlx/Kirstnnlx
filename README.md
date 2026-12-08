@@ -1,11 +1,8 @@
-
 <h1 align="center">✩°｡⋆⸜ 🎧✮˙✧˖°📷 ༘ ⋆｡˚</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Pacifico&color=FFB6C1&size=24&center=true&vCenter=true&lines=Oh%2C+hey!+It%27s+Kirsten.;Aspiring+Software+Engineer;Cybersecurity+Enthusiast;Lifelong+Learner;UI%2FUX+Lover" alt="Typing SVG">
 </p>
-
-
 
 ### 𝐋𝐞𝐚𝐫𝐧𝐢𝐧𝐠...
 <p align="left">
@@ -27,9 +24,10 @@
   <img src="https://img.shields.io/badge/Git-F8BBD0?style=for-the-badge&logo=git&logoColor=white" height="35">
 </p>
 
+<br>
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Kirstnnlx&show_icons=true&include_all_commits=true&title_color=F8BBD0&icon_color=F48FB1&text_color=E8E5EB&bg_color=111113&border_color=363036&ring_color=F8BBD0&border_radius=12" alt="GitHub Stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Kirstnnlx&show_icons=true&include_all_commits=true&hide=issues,contribs&show=prs_merged_percentage,contributions&custom_title=Kirsten%20Roan%20%E0%AD%A8%E0%A7%8E%27s%20GitHub%20Stats&title_color=F8BBD0&icon_color=F48FB1&text_color=E8E5EB&bg_color=111113&border_color=363036&ring_color=F8BBD0&border_radius=12" alt="GitHub Stats"/>
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=Kirstnnlx&layout=compact&langs_count=8&title_color=F8BBD0&text_color=E8E5EB&bg_color=111113&border_color=363036&border_radius=12" alt="Top Languages"/>
 </p>
 
